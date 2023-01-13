@@ -48,3 +48,55 @@ def get_cantilever_data(clusters_of_interest=[1]):
         list(design_variables.values()), list(performance_attributes.values())
     )
     return dataset
+
+
+def get_log_modal_mass_y(
+    reaction_force_y: np.ndarray, frequency: np.ndarray
+) -> np.ndarray:
+    log_modal_mass = 2 * np.log(np.abs(reaction_force_y)) - 4 * np.log(
+        2 * np.pi * frequency
+    )
+    return log_modal_mass
+
+
+def get_spiral_data(num_modes: int = 3):
+    data_path = "../data/spiral/10513 points/"
+    input_data = pd.read_csv(data_path + "Inputs.csv", index_col="design")
+    # Apply log to columns such that they are more uniform
+    apply_log = ["cs_half_width", "cs_half_height", "spiral_turns", "cs_scale"]
+    input_data[apply_log] = np.log(input_data[apply_log])
+    output_data = pd.read_csv(data_path + "Outputs.csv", index_col="design")
+    num_modes_total = 12
+    freq_columns = [f"M{i+1}_F" for i in range(num_modes_total)]
+    reaction_force_columns = [f"M{i+1}_RFY" for i in range(num_modes_total)]
+    freqs = output_data[freq_columns]
+    reaction_force_y = output_data[reaction_force_columns]
+    log_modal_mass_y = get_log_modal_mass_y(
+        reaction_force_y.to_numpy(), freqs.to_numpy()
+    )
+    modes_of_interest = np.argsort(log_modal_mass_y, axis=1)[:, -num_modes:]
+
+    design_variables = {}
+    for column in input_data.columns:
+        design_variables[column] = DataReal.from_data(
+            input_data[column].to_numpy(), column
+        )
+
+    performance_attributes = {}
+    for imode in range(num_modes):
+        mode_freqs = output_data[freq_columns].to_numpy()[
+            np.arange(output_data.shape[0]), modes_of_interest[:, -imode - 1]
+        ]
+        performance_attributes[f"log_M{imode+1}_F"] = DataReal.from_data(
+            np.log(mode_freqs), f"log_M{imode+1}_F"
+        )
+        mode_reaction_force = output_data[reaction_force_columns].to_numpy()[
+            np.arange(output_data.shape[0]), modes_of_interest[:, -imode - 1]
+        ]
+        performance_attributes[f"log_M{imode+1}_RFY"] = DataReal.from_data(
+            np.log(np.abs(mode_reaction_force)), f"log_M{imode+1}_RFY"
+        )
+    dataset = DataSet.from_features_list(
+        list(design_variables.values()), list(performance_attributes.values())
+    )
+    return dataset
