@@ -59,7 +59,7 @@ def get_log_modal_mass_y(
     return log_modal_mass
 
 
-def get_spiral_data(num_modes: int = 3):
+def get_spiral_data(num_modes: int = 3, use_clustering=False):
     data_path = "../data/spiral/10513 points/"
     input_data = pd.read_csv(data_path + "Inputs.csv", index_col="design")
     # Apply log to columns such that they are more uniform
@@ -70,11 +70,21 @@ def get_spiral_data(num_modes: int = 3):
     freq_columns = [f"M{i+1}_F" for i in range(num_modes_total)]
     reaction_force_columns = [f"M{i+1}_RFY" for i in range(num_modes_total)]
     freqs = output_data[freq_columns]
-    reaction_force_y = output_data[reaction_force_columns]
-    log_modal_mass_y = get_log_modal_mass_y(
-        reaction_force_y.to_numpy(), freqs.to_numpy()
-    )
-    modes_of_interest = np.argsort(log_modal_mass_y, axis=1)[:, -num_modes:]
+    if use_clustering:
+        f = np.load(data_path + "permutation.npz")
+        design_idx, branch_idx, mode_idx = (
+            f["design_idx"],
+            f["branch_idx"],
+            f["mode_idx"],
+        )
+        modes_of_interest = np.empty((output_data.shape[0], 3), dtype=int)
+        modes_of_interest[design_idx, branch_idx] = mode_idx
+    else:
+        reaction_force_y = output_data[reaction_force_columns]
+        log_modal_mass_y = get_log_modal_mass_y(
+            reaction_force_y.to_numpy(), freqs.to_numpy()
+        )
+        modes_of_interest = np.argsort(log_modal_mass_y, axis=1)[:, -num_modes:]
 
     design_variables = {}
     for column in input_data.columns:
