@@ -1,0 +1,5 @@
+10 spirals for requested performance attribute.
+
+"requested attr": requested perfomance attributes (log frequency, and log modal mass in y direction) for the three modes with the largest modal masses.
+"best designs": the three best designs (once with minimal design error) for the requested performance attributes.
+"pred attr": the cVAE predictions for the suggested designs.

@@ -1,0 +1,1042 @@
+activation: leaky_relu
+dataset: !!python/object:dataset.data_set.MetaDataSet
+  name: default
+  x:
+    cs_half_height: !!python/object:dataset.features.real.DataReal
+      data: null
+      data_type: &id004 !!python/object/apply:numpy.dtype
+        args:
+        - f8
+        - false
+        - true
+        state: !!python/tuple
+        - 3
+        - <
+        - null
+        - null
+        - null
+        - -1
+        - -1
+        - 0
+      max_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - &id001 !!python/object/apply:numpy.dtype
+        args:
+        - f8
+        - false
+        - true
+        state: !!python/tuple
+        - 3
+        - <
+        - null
+        - null
+        - null
+        - -1
+        - -1
+        - 0
+      - !!binary |
+        kL/CItot5j8=
+      mean_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        Vd4wseif2D8=
+      min_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      name: cs_half_height
+      scaling_type: standard
+      shape: !!python/tuple
+      - 1
+      std_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        sEl/TXU3yT8=
+      transformer: !!python/object:dataset.data_transformers.StandardDataTransformer
+        identifier: standard
+        transformer: !!python/object:sklearn.preprocessing._data.StandardScaler
+          _sklearn_version: 1.1.3
+          copy: true
+          mean_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - &id002 !!python/name:numpy.ndarray ''
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - &id003 !!python/object/apply:numpy.dtype
+              args:
+              - f8
+              - false
+              - true
+              state: !!python/tuple
+              - 3
+              - <
+              - null
+              - null
+              - null
+              - -1
+              - -1
+              - 0
+            - false
+            - !!binary |
+              Vd4wseif2D8=
+          n_features_in_: 1
+          n_samples_seen_: !!python/object/apply:numpy.core.multiarray.scalar
+          - &id005 !!python/object/apply:numpy.dtype
+            args:
+            - i8
+            - false
+            - true
+            state: !!python/tuple
+            - 3
+            - <
+            - null
+            - null
+            - null
+            - -1
+            - -1
+            - 0
+          - !!binary |
+            vigAAAAAAAA=
+          scale_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              sEl/TXU3yT8=
+          var_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              Hkj/ZQffoz8=
+          with_mean: true
+          with_std: true
+      type: real
+    cs_half_width: !!python/object:dataset.features.real.DataReal
+      data: null
+      data_type: *id004
+      max_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        1EUq/yzA+T8=
+      mean_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        knbtaOsr6T8=
+      min_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        BCiCJDc2Kj8=
+      name: cs_half_width
+      scaling_type: standard
+      shape: !!python/tuple
+      - 1
+      std_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        PUTKUVqR2z8=
+      transformer: !!python/object:dataset.data_transformers.StandardDataTransformer
+        identifier: standard
+        transformer: !!python/object:sklearn.preprocessing._data.StandardScaler
+          _sklearn_version: 1.1.3
+          copy: true
+          mean_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              knbtaOsr6T8=
+          n_features_in_: 1
+          n_samples_seen_: !!python/object/apply:numpy.core.multiarray.scalar
+          - *id005
+          - !!binary |
+            vigAAAAAAAA=
+          scale_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              PUTKUVqR2z8=
+          var_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              FXmJpdy/xz8=
+          with_mean: true
+          with_std: true
+      type: real
+    cs_scale: !!python/object:dataset.features.real.DataReal
+      data: null
+      data_type: *id004
+      max_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        kL/CItot5j8=
+      mean_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        MSHWb/r+rD8=
+      min_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        0LoFO5st5r8=
+      name: cs_scale
+      scaling_type: standard
+      shape: !!python/tuple
+      - 1
+      std_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        oHVKiB371z8=
+      transformer: !!python/object:dataset.data_transformers.StandardDataTransformer
+        identifier: standard
+        transformer: !!python/object:sklearn.preprocessing._data.StandardScaler
+          _sklearn_version: 1.1.3
+          copy: true
+          mean_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              MSHWb/r+rD8=
+          n_features_in_: 1
+          n_samples_seen_: !!python/object/apply:numpy.core.multiarray.scalar
+          - *id005
+          - !!binary |
+            vigAAAAAAAA=
+          scale_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              oHVKiB371z8=
+          var_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              dlpQC634wT8=
+          with_mean: true
+          with_std: true
+      type: real
+    spiral_height: !!python/object:dataset.features.real.DataReal
+      data: null
+      data_type: *id004
+      max_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        5dAi2/n+PUA=
+      mean_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        aCV9iLfkLUA=
+      min_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        Y7fPKjOlhT8=
+      name: spiral_height
+      scaling_type: standard
+      shape: !!python/tuple
+      - 1
+      std_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        09Bfa6s2IUA=
+      transformer: !!python/object:dataset.data_transformers.StandardDataTransformer
+        identifier: standard
+        transformer: !!python/object:sklearn.preprocessing._data.StandardScaler
+          _sklearn_version: 1.1.3
+          copy: true
+          mean_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              aCV9iLfkLUA=
+          n_features_in_: 1
+          n_samples_seen_: !!python/object/apply:numpy.core.multiarray.scalar
+          - *id005
+          - !!binary |
+            vigAAAAAAAA=
+          scale_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              09Bfa6s2IUA=
+          var_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              c+xsEOeEUkA=
+          with_mean: true
+          with_std: true
+      type: real
+    spiral_scale: !!python/object:dataset.features.real.DataReal
+      data: null
+      data_type: *id004
+      max_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        XwfOGVEaH0A=
+      mean_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        HkGPkdfNFUA=
+      min_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        C0YldQIaAEA=
+      name: spiral_scale
+      scaling_type: standard
+      shape: !!python/tuple
+      - 1
+      std_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        8Ygh1J5v9D8=
+      transformer: !!python/object:dataset.data_transformers.StandardDataTransformer
+        identifier: standard
+        transformer: !!python/object:sklearn.preprocessing._data.StandardScaler
+          _sklearn_version: 1.1.3
+          copy: true
+          mean_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              HkGPkdfNFUA=
+          n_features_in_: 1
+          n_samples_seen_: !!python/object/apply:numpy.core.multiarray.scalar
+          - *id005
+          - !!binary |
+            vigAAAAAAAA=
+          scale_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              8Ygh1J5v9D8=
+          var_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              OdA7xBca+j8=
+          with_mean: true
+          with_std: true
+      type: real
+    spiral_turns: !!python/object:dataset.features.real.DataReal
+      data: null
+      data_type: *id004
+      max_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        34FQe58s9j8=
+      mean_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        WNDj6GCq5j8=
+      min_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        1PxXBo02Gj8=
+      name: spiral_turns
+      scaling_type: standard
+      shape: !!python/tuple
+      - 1
+      std_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        N7Klw4GR2D8=
+      transformer: !!python/object:dataset.data_transformers.StandardDataTransformer
+        identifier: standard
+        transformer: !!python/object:sklearn.preprocessing._data.StandardScaler
+          _sklearn_version: 1.1.3
+          copy: true
+          mean_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              WNDj6GCq5j8=
+          n_features_in_: 1
+          n_samples_seen_: !!python/object/apply:numpy.core.multiarray.scalar
+          - *id005
+          - !!binary |
+            vigAAAAAAAA=
+          scale_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              N7Klw4GR2D8=
+          var_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              Bc+DR9jcwj8=
+          with_mean: true
+          with_std: true
+      type: real
+  y:
+    log_M1_F: !!python/object:dataset.features.real.DataReal
+      data: null
+      data_type: *id004
+      max_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        zQ8+a9a7JkA=
+      mean_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        naVlTk1gFkA=
+      min_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        VuRa2GQgDkA=
+      name: log_M1_F
+      scaling_type: standard
+      shape: !!python/tuple
+      - 1
+      std_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        K5JEqti86z8=
+      transformer: !!python/object:dataset.data_transformers.StandardDataTransformer
+        identifier: standard
+        transformer: !!python/object:sklearn.preprocessing._data.StandardScaler
+          _sklearn_version: 1.1.3
+          copy: true
+          mean_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              naVlTk1gFkA=
+          n_features_in_: 1
+          n_samples_seen_: !!python/object/apply:numpy.core.multiarray.scalar
+          - *id005
+          - !!binary |
+            vigAAAAAAAA=
+          scale_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              K5JEqti86z8=
+          var_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              hVrfFggL6D8=
+          with_mean: true
+          with_std: true
+      type: real
+    log_M1_MMY: !!python/object:dataset.features.real.DataReal
+      data: null
+      data_type: *id004
+      max_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        kKaxoEBqB8A=
+      mean_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        kW4Rn639E8A=
+      min_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        xPYIozowIsA=
+      name: log_M1_MMY
+      scaling_type: standard
+      shape: !!python/tuple
+      - 1
+      std_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        7sou9KXc6z8=
+      transformer: !!python/object:dataset.data_transformers.StandardDataTransformer
+        identifier: standard
+        transformer: !!python/object:sklearn.preprocessing._data.StandardScaler
+          _sklearn_version: 1.1.3
+          copy: true
+          mean_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              kW4Rn639E8A=
+          n_features_in_: 1
+          n_samples_seen_: !!python/object/apply:numpy.core.multiarray.scalar
+          - *id005
+          - !!binary |
+            vigAAAAAAAA=
+          scale_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              7sou9KXc6z8=
+          var_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              Qh9JeUlC6D8=
+          with_mean: true
+          with_std: true
+      type: real
+    log_M2_F: !!python/object:dataset.features.real.DataReal
+      data: null
+      data_type: *id004
+      max_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        xe+E7EPaJkA=
+      mean_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        7VkxaNTLGEA=
+      min_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        QfsVQTtED0A=
+      name: log_M2_F
+      scaling_type: standard
+      shape: !!python/tuple
+      - 1
+      std_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        PK3ahA+M8T8=
+      transformer: !!python/object:dataset.data_transformers.StandardDataTransformer
+        identifier: standard
+        transformer: !!python/object:sklearn.preprocessing._data.StandardScaler
+          _sklearn_version: 1.1.3
+          copy: true
+          mean_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              7VkxaNTLGEA=
+          n_features_in_: 1
+          n_samples_seen_: !!python/object/apply:numpy.core.multiarray.scalar
+          - *id005
+          - !!binary |
+            vigAAAAAAAA=
+          scale_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              PK3ahA+M8T8=
+          var_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              YbD0CWs+8z8=
+          with_mean: true
+          with_std: true
+      type: real
+    log_M2_MMY: !!python/object:dataset.features.real.DataReal
+      data: null
+      data_type: *id004
+      max_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        2Mh6xU8kCsA=
+      mean_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        97br7z87F8A=
+      min_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        yOEEhrg8I8A=
+      name: log_M2_MMY
+      scaling_type: standard
+      shape: !!python/tuple
+      - 1
+      std_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        6BzjpvM38D8=
+      transformer: !!python/object:dataset.data_transformers.StandardDataTransformer
+        identifier: standard
+        transformer: !!python/object:sklearn.preprocessing._data.StandardScaler
+          _sklearn_version: 1.1.3
+          copy: true
+          mean_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              97br7z87F8A=
+          n_features_in_: 1
+          n_samples_seen_: !!python/object/apply:numpy.core.multiarray.scalar
+          - *id005
+          - !!binary |
+            vigAAAAAAAA=
+          scale_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              6BzjpvM38D8=
+          var_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              Nfdf96pw8D8=
+          with_mean: true
+          with_std: true
+      type: real
+    log_M3_F: !!python/object:dataset.features.real.DataReal
+      data: null
+      data_type: *id004
+      max_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        7yB/4x3NJkA=
+      mean_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        ERzKyO3iGUA=
+      min_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        0Qi+lETEEEA=
+      name: log_M3_F
+      scaling_type: standard
+      shape: !!python/tuple
+      - 1
+      std_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        udRieeAY8z8=
+      transformer: !!python/object:dataset.data_transformers.StandardDataTransformer
+        identifier: standard
+        transformer: !!python/object:sklearn.preprocessing._data.StandardScaler
+          _sklearn_version: 1.1.3
+          copy: true
+          mean_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              ERzKyO3iGUA=
+          n_features_in_: 1
+          n_samples_seen_: !!python/object/apply:numpy.core.multiarray.scalar
+          - *id005
+          - !!binary |
+            vigAAAAAAAA=
+          scale_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              udRieeAY8z8=
+          var_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              HiwEzjvL9j8=
+          with_mean: true
+          with_std: true
+      type: real
+    log_M3_MMY: !!python/object:dataset.features.real.DataReal
+      data: null
+      data_type: *id004
+      max_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        iL7GN6BID8A=
+      mean_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        o7X+bMShGcA=
+      min_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        rJ1Yd2NGJMA=
+      name: log_M3_MMY
+      scaling_type: standard
+      shape: !!python/tuple
+      - 1
+      std_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        5SbiO7P56T8=
+      transformer: !!python/object:dataset.data_transformers.StandardDataTransformer
+        identifier: standard
+        transformer: !!python/object:sklearn.preprocessing._data.StandardScaler
+          _sklearn_version: 1.1.3
+          copy: true
+          mean_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              o7X+bMShGcA=
+          n_features_in_: 1
+          n_samples_seen_: !!python/object/apply:numpy.core.multiarray.scalar
+          - *id005
+          - !!binary |
+            vigAAAAAAAA=
+          scale_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              5SbiO7P56T8=
+          var_: !!python/object/apply:numpy.core.multiarray._reconstruct
+            args:
+            - *id002
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 1
+            - *id003
+            - false
+            - !!binary |
+              pjLRfsQV5T8=
+          with_mean: true
+          with_std: true
+      type: real
+latent_dim: 4
+layer_widths:
+- 64
+- 64
+loss_weights:
+  kl: 0.1
+  x: 1.0
+  y: 1.0
+name: CondVAEModel
+optimizer: null
+pass_y_to_encoder: false
+x_heads_layer_widths: {}
+y_heads_layer_widths: {}
